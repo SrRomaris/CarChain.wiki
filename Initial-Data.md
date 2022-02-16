@@ -2,14 +2,16 @@
 
 ## Miembros y roles:
 
-**Christian Romarís Caamaño** - Frontend Developer
-    Funciones: Programación de la parte visual de la aplicación
+* **Christian Romarís Caamaño** - Frontend Developer
+    - Programación de la parte visual de la aplicación
 
-**Jorge Berbel Carballal** - Infrastructure Developer 
-    Funciones: Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
-*** Manuel Framíl de Amorín **- Backend Developer
-*** Ángel Paderne Cózar** - Backend Developer
-    Funciones: Desarrollo de la red blockchain y la capa de persistencia y consulta de información
+* **Jorge Berbel Carballal** - Infrastructure Developer 
+    - Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
+* **Manuel Framíl de Amorín** - Backend Developer
+    - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
+
+* **Ángel Paderne Cózar** - Backend Developer
+    - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
 
 ## Especificación del sistema a desarrollar:
 
