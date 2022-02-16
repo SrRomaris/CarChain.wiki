@@ -1,0 +1,26 @@
+Equipo ECO:
+
+Miembros y roles:
+
+Christian Romarís Caamaño - Frontend Developer
+    Funciones: Programación de la parte visual de la aplicación
+
+Jorge Berbel Carballal - Infrastructure Developer 
+    Funciones: Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
+Manuel Framíl de Amorín - Backend Developer
+Ángel Paderne Cózar - Backend Developer
+    Funciones: Desarrollo de la red blockchain y la capa de persistencia y consulta de información
+
+El proyecto consiste en el desarrollo de una aplicación móvil en la que se registrará información histórica de vehículos sobre una red blockchain lo que asegura la veracidad de los datos a lo largo del tipo. En la aplicación se podrán dar de altas vehículos y registrar diferente información sobre ellos:
+ -> Compras/Ventas con la información de los propietarios
+ -> Accidentes que haya tenido el coche
+ -> Alteraciones que se hayan hecho sobre el coche
+ -> Reparaciones llevadas a cabo
+ -> Mantenimientos
+
+Adicionalmente los usuarios podrán vincular un dispositivo bluetooth que permita mantener información actualizada relacionada con el kilometraje del vehículo.
+
+Toda la información que se introduce podrá ser acompañada de documentos que aseguren la veracidad de los datos. Todos estos datos podrán ser consultados por cualquier usuario que tenga el número de bastidor del vehículo. 
+
+
+
