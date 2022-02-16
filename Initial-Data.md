@@ -7,8 +7,8 @@
 
 **Jorge Berbel Carballal** - Infrastructure Developer 
     Funciones: Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
-* Manuel Framíl de Amorín - Backend Developer
-* Ángel Paderne Cózar - Backend Developer
+*** Manuel Framíl de Amorín **- Backend Developer
+*** Ángel Paderne Cózar** - Backend Developer
     Funciones: Desarrollo de la red blockchain y la capa de persistencia y consulta de información
 
 ## Especificación del sistema a desarrollar:
