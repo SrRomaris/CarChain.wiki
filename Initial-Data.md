@@ -6,7 +6,7 @@
     - Será el responsable de tomar las decisiones tecnológicas: decidir los lenguajes y frameworks que se van a emplear para cada módulo de la aplicación.
 * **Jorge Berbel Carballal** - Infrastructure Developer 
     - Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
-* **Manuel Framíl de Amorín** - Backend Developer
+* **Manuel Framíl de Amorín** - CEO
     - Persona encargada de tomar las decisiones sobre que objetivos y en que priorida se deben abordar. Será el responsable de validar que el sistema cumple con los requisitos establecidos.
 * **Ángel Paderne Cózar** - COO
     - Perfil encargado de coordinar los procesos y operaciones de la compañía. Responsable de la arquitectura y 
