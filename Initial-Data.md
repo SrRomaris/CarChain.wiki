@@ -14,15 +14,16 @@
 
 ## Especificación del sistema a desarrollar:
 
-El proyecto consiste en el desarrollo de una aplicación móvil en la que se registrará información histórica de vehículos sobre una red blockchain lo que asegura la veracidad de los datos a lo largo del tipo. En la aplicación se podrán dar de altas vehículos y registrar diferente información sobre ellos:
+El proyecto consiste en el desarrollo de una aplicación móvil en la que se podrá registrar y consultar información histórica sobre vehículos motorizados. Los datos se almacenarán sobre una red blockchain, de forma que se asegure la inviolavidad y persistencia de los mismos.
+En la aplicación se podrán dar de altas vehículos y registrar la siguiente información sobre ellos:
 
 *   Compras/Ventas con la información de los propietarios
-*   Accidentes que haya tenido el coche
-*   Alteraciones que se hayan hecho sobre el coche
+*   Accidentes que haya tenido el vehículo
+*   Alteraciones que se hayan hecho sobre el vehículo
 *   Reparaciones llevadas a cabo
 *   Mantenimientos
 
-Adicionalmente los usuarios podrán vincular un dispositivo bluetooth que permita mantener información actualizada relacionada con el kilometraje del vehículo.
+Adicionalmente los usuarios podrán vincular un dispositivo bluetooth que permita mantener información actualizada sobre el kilometraje del vehículo.
 
 Toda la información que se introduce podrá ser acompañada de documentos que aseguren la veracidad de los datos. Todos estos datos podrán ser consultados por cualquier usuario que tenga el número de bastidor del vehículo. 
 
