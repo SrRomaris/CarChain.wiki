@@ -3,9 +3,9 @@
 ## Miembros y roles:
 
 * **Christian Romarís Caamaño** - CTO
-    - Será el responsable de tomar las decisiones tecnológicas: decidir los lenguajes y frameworks que se van a emplear para cada módulo de la aplicación.
-* **Jorge Berbel Carballal** - Infrastructure Developer 
-    - Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
+    - Tomará las decisiones tecnológicas: arquitectura de la aplicación, conexiones con otros servicios... orientando los procesos a mejorar el producto final.
+* **Jorge Berbel Carballal** - CIO
+    - Será el responsable de tomar las decisiones en cuanto a la elección de sistemas TI, tanto software (lenguajes y frameworks que se van a emplear para cada módulo), como hardware (sistemas y conexiones bluetooth, conexion con los vehículos).
 * **Manuel Framíl de Amorín** - CEO
     - Persona encargada de tomar las decisiones sobre que objetivos y en que priorida se deben abordar. Será el responsable de validar que el sistema cumple con los requisitos establecidos.
 * **Ángel Paderne Cózar** - COO
