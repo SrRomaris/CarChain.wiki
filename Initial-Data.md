@@ -11,7 +11,8 @@
     - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
 
 * **Ángel Paderne Cózar** - COO
-    - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
+    - Perfil encargado de coordinar los procesos y operaciones de la compañía. Responsable de la arquitectura y 
+      de la validación funcional del sistema.
 
 ## Especificación del sistema a desarrollar:
 
