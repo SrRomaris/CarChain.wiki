@@ -2,14 +2,12 @@
 
 ## Miembros y roles:
 
-* **Christian Romarís Caamaño** - Frontend Developer
-    - Programación de la parte visual de la aplicación
-
+* **Christian Romarís Caamaño** - CTO
+    - Será el responsable de tomar las decisiones tecnológicas: decidir los lenguajes y frameworks que se van a emplear para cada módulo de la aplicación.
 * **Jorge Berbel Carballal** - Infrastructure Developer 
     - Configuración y programación de la integración con sistemas externos: Bluetooth y Cámara
 * **Manuel Framíl de Amorín** - Backend Developer
-    - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
-
+    - Persona encargada de tomar las decisiones sobre que objetivos y en que priorida se deben abordar. Será el responsable de validar que el sistema cumple con los requisitos establecidos.
 * **Ángel Paderne Cózar** - COO
     - Perfil encargado de coordinar los procesos y operaciones de la compañía. Responsable de la arquitectura y 
       de la validación funcional del sistema.
