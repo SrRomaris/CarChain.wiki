@@ -6,7 +6,7 @@
     - Tomará las decisiones tecnológicas: arquitectura de la aplicación, conexiones con otros servicios... orientando los procesos a mejorar el producto final.
 * **Jorge Berbel Carballal** - CIO
     - Será el responsable de tomar las decisiones en cuanto a la elección de sistemas TI, tanto software (lenguajes y frameworks que se van a emplear para cada módulo), como hardware (sistemas y conexiones bluetooth, conexion con los vehículos).
-* **Manuel Framíl de Amorín** - CEO
+* **Manuel Framil de Amorín** - CEO
     - Persona encargada de tomar las decisiones sobre que objetivos y en que priorida se deben abordar. Será el responsable de validar que el sistema cumple con los requisitos establecidos.
 * **Ángel Paderne Cózar** - COO
     - Perfil encargado de coordinar los procesos y operaciones de la compañía. Responsable de la arquitectura y 
