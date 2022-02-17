@@ -1,4 +1,4 @@
-# Equipo ECO:
+# Equipo CarChain:
 
 ## Miembros y roles:
 
