@@ -10,7 +10,7 @@
 * **Manuel Framíl de Amorín** - Backend Developer
     - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
 
-* **Ángel Paderne Cózar** - Backend Developer
+* **Ángel Paderne Cózar** - COO
     - Desarrollo de la red blockchain y la capa de persistencia y consulta de información
 
 ## Especificación del sistema a desarrollar:
