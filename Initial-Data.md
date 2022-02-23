@@ -31,11 +31,11 @@ Toda la información que se introduce podrá ser acompañada de documentos que a
 
 ## Estudio del estado del arte:
 
-Actualmente existe una apliación web, llamada carchain (https://thecarchain.com/), basada en la idea de almacenar los datos de vehículos sobre una blockchain, pero que no cuenta con aplicación móvil. Esta aplicación cuenta con las siguientes funcionalidades:
+Actualmente existe una apliación web llamada carchain (https://thecarchain.com/), que no cuenta con aplicación móvil, basada en la idea de almacenar los datos de vehículos sobre una blockchain para facilitar la veracidad información en la compraventa de coches. La aplicación esta orientada principalmente al mercado clásico. Esta aplicación cuenta con las siguientes funcionalidades:
 
 * Registro de usuarios de tipo privado o empresarial.
 * Registro de vehículos como vendedor privado o de concesionario.
-  - Permite ingresar todos los datos relevantes del vehículo, así como, la documentación asociada en diferentes formatos: reparaciones, certificados, etc.
+  - Permite ingresar todos los datos relevantes del vehículo, así como, la documentación asociada: reparaciones, certificados... En diferentes formatos (.PNG, .PDF, etc).
 * Publicación del vehículo para su venta.
 * Generación de código QR dinámico. La idea es llevar este código pegado en el vehículo de modo que cualquier persona pueda escanearlo y obtener su información al instante.
 * Buscador de compra de vehículo.
@@ -45,8 +45,11 @@ Actualmente existe una apliación web, llamada carchain (https://thecarchain.com
 
 ![coche2](https://user-images.githubusercontent.com/92544264/155397330-cd85b9a4-e958-4c25-9454-8e2a44c52821.PNG)
 
-  - Si escaneamos el código QR se nos muestra la misma información.
+  - Si escaneamos el código QR se muestra la misma información.
+
+![cocheQR](https://user-images.githubusercontent.com/92544264/155407860-ddceffe2-52c2-4f3e-a69d-c3850b0416cf.jpg)
 
 
+* Existe la funcionalidad de crear "Eventos" donde exponer varios coches al público en directo.
 
 
