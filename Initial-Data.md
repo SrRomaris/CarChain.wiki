@@ -27,5 +27,26 @@ Adicionalmente los usuarios podrán vincular un dispositivo bluetooth que permit
 
 Toda la información que se introduce podrá ser acompañada de documentos que aseguren la veracidad de los datos. Todos estos datos podrán ser consultados por cualquier usuario que tenga el número de bastidor del vehículo. 
 
+## Arquitectura de comunicaciones:
+
+## Estudio del estado del arte:
+
+Actualmente existe una apliación web, llamada carchain (https://thecarchain.com/), basada en la idea de almacenar los datos de vehículos sobre una blockchain, pero que no cuenta con aplicación móvil. Esta aplicación cuenta con las siguientes funcionalidades:
+
+* Registro de usuarios de tipo privado o empresarial.
+* Registro de vehículos como vendedor privado o de concesionario.
+  - Permite ingresar todos los datos relevantes del vehículo, así como, la documentación asociada en diferentes formatos: reparaciones, certificados, etc.
+* Publicación del vehículo para su venta.
+* Generación de código QR dinámico. La idea es llevar este código pegado en el vehículo de modo que cualquier persona pueda escanearlo y obtener su información al instante.
+* Buscador de compra de vehículo.
+  - El coche seleccionado se muestra con todos sus detalles, acompañado de una descripción y con enlace a coches similares.
+ 
+![coche1](https://user-images.githubusercontent.com/92544264/155397290-0b4a977d-430d-422c-870e-ed3abd434c61.PNG)
+
+![coche2](https://user-images.githubusercontent.com/92544264/155397330-cd85b9a4-e958-4c25-9454-8e2a44c52821.PNG)
+
+  - Si escaneamos el código QR se nos muestra la misma información.
+
+
 
 
