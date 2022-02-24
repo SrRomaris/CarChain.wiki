@@ -28,6 +28,12 @@ Adicionalmente los usuarios podrán vincular un dispositivo bluetooth que permit
 Toda la información que se introduce podrá ser acompañada de documentos que aseguren la veracidad de los datos. Todos estos datos podrán ser consultados por cualquier usuario que tenga el número de bastidor del vehículo. 
 
 ## Arquitectura de comunicaciones:
+La arquitectura de la aplicación se dividirá en servicios, que hemos clasificado en 3 capas:
+1. Frontend: En esta capa se encuentran la aplicación Android y la página web. Comenzaremos desarrollando la aplicación móvil.
+2. Capa de lógica de negocio: En esta capa se agrupan todos los servicios que implementen lógica de negocio.
+3. Backend: Agrupa a los servicios que van a encapsular la conexion con las bases de datos y la red de Etherum.
+
+
 
 ## Estudio del estado del arte:
 
