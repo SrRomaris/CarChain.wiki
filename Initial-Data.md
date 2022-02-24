@@ -33,7 +33,9 @@ La arquitectura de la aplicación se dividirá en servicios, que hemos clasifica
 2. Capa de lógica de negocio: En esta capa se agrupan todos los servicios que implementen lógica de negocio.
 3. Backend: Agrupa a los servicios que van a encapsular la conexion con las bases de datos y la red de Etherum.
 
+Los servicios expondrán una API que será accesible mediante HTTP. Estas APIs serán consumidas por otros servicios y por las aplicaciones del frontend.
 
+![comms_arch drawio (1)](https://user-images.githubusercontent.com/43822715/155587420-e6e5467d-bfb6-45ce-a3cb-9a7da4e67242.png)
 
 ## Estudio del estado del arte:
 
