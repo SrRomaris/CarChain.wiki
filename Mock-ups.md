@@ -19,10 +19,10 @@ First mock-ups of the app.
 ![descripcionVehiculo](https://user-images.githubusercontent.com/43822715/156628932-af874f0f-4e3d-45ea-baa7-bfdef04eb40a.PNG)
 
 # Update vehicle data
-![anadirDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629323-6f52abb1-9e2c-4cd7-85a2-edbd14a7fec0.PNG)
-![confirmacionAnadirDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629326-bb60dfb9-2e52-463e-a3c3-2626ac58843e.PNG)
 ![actualizarDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629320-8a439991-b368-44fe-ac30-db228ae7619c.PNG)
 ![actualizarDatosVehiculo2](https://user-images.githubusercontent.com/43822715/156629322-97a98903-5133-4ce0-b06a-6709152f34f3.PNG)
+![anadirDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629323-6f52abb1-9e2c-4cd7-85a2-edbd14a7fec0.PNG)
+![confirmacionAnadirDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629326-bb60dfb9-2e52-463e-a3c3-2626ac58843e.PNG)
 
 # Transfer vehicle
 ![transferirVehiculo](https://user-images.githubusercontent.com/43822715/156629450-1b6f52ce-1209-4ebb-a9b3-0fd6caa722ba.PNG)
