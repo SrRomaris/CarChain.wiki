@@ -25,6 +25,7 @@ First mock-ups of the app.
 # Update vehicle data
 ![actualizarDatosVehiculo](https://user-images.githubusercontent.com/43822715/156629320-8a439991-b368-44fe-ac30-db228ae7619c.PNG)
 ![actualizarDatosVehiculo2](https://user-images.githubusercontent.com/43822715/156629322-97a98903-5133-4ce0-b06a-6709152f34f3.PNG)
+![attachDocument](https://user-images.githubusercontent.com/92544264/156644466-b237a3bd-2c82-406f-b909-040a3d805a33.PNG)
 
 # Transfer vehicle
 ![transferirVehiculo](https://user-images.githubusercontent.com/43822715/156629450-1b6f52ce-1209-4ebb-a9b3-0fd6caa722ba.PNG)
