@@ -10,13 +10,13 @@ Hemos realizado una primera implementación con Kotlin y Android Studio de los m
 ![WhatsApp Image 2022-03-10 at 10 54 59](https://user-images.githubusercontent.com/43822715/157718705-954a6435-3d4f-4b69-8538-c0428f1ea3fc.jpeg)
 
 ## Registro de un usuario
-![Register](https://user-images.githubusercontent.com/36989755/157751896-16847bf4-fdcd-414c-a43d-134a59244887.PNG)
+![Register](https://user-images.githubusercontent.com/36989755/157755326-5eb1fa24-5a93-4287-a628-ec3869043079.PNG)
 
 ## Transferir vehículo
-![transfer](https://user-images.githubusercontent.com/36989755/157751651-ce953537-3905-4d4e-adc3-25acefa99e05.PNG)
+![transfer](https://user-images.githubusercontent.com/36989755/157755379-9cee9610-6504-4d4d-8b7e-028299639279.PNG)
 
 ## Configuración de la aplicación
-![Settings](https://user-images.githubusercontent.com/36989755/157751671-f1680079-91cf-4203-bff2-5a675aaac9bc.PNG)
+![Settings](https://user-images.githubusercontent.com/36989755/157755426-e9881a1e-a5cc-4665-89ce-4ae6f1cd9602.PNG)
 
 ## Añadir datos de vehículo
 ![ADD_VEHICLE](https://user-images.githubusercontent.com/92544264/157751655-5c137a18-e079-4785-ad81-086afa8ffa46.png)
