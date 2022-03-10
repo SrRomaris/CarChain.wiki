@@ -22,6 +22,5 @@ Hemos realizado una primera implementación con Kotlin y Android Studio de los m
 ![ADD_VEHICLE](https://user-images.githubusercontent.com/92544264/157751655-5c137a18-e079-4785-ad81-086afa8ffa46.png)
 
 ## Actualizar datos de vehículo
-![UPDATE_DATA_VEHICLE](https://user-images.githubusercontent.com/92544264/157751680-e459a37a-c1c2-4f02-9ee5-cee495eb5cfa.png)
-
+![UPDATE_DATA_VEHICLE](https://user-images.githubusercontent.com/92544264/157752162-e85fc983-1431-445f-8522-34a60a6b4ebf.png)
 
