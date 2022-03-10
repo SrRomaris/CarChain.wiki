@@ -10,7 +10,7 @@ Hemos realizado una primera implementación con Kotlin y Android Studio de los m
 ![WhatsApp Image 2022-03-10 at 10 54 59](https://user-images.githubusercontent.com/43822715/157718705-954a6435-3d4f-4b69-8538-c0428f1ea3fc.jpeg)
 
 ## Registro usuario
-![Register](https://user-images.githubusercontent.com/36989755/157751531-32a43e09-9397-42a6-9e89-981dd012479f.PNG)
+![Register](https://user-images.githubusercontent.com/36989755/157751896-16847bf4-fdcd-414c-a43d-134a59244887.PNG)
 
 ## Transferir vehículo
 ![transfer](https://user-images.githubusercontent.com/36989755/157751651-ce953537-3905-4d4e-adc3-25acefa99e05.PNG)
