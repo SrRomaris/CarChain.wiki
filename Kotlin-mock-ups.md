@@ -18,4 +18,10 @@ Hemos realizado una primera implementación con Kotlin y Android Studio de los m
 ## Configuración de la aplicación
 ![Settings](https://user-images.githubusercontent.com/36989755/157751671-f1680079-91cf-4203-bff2-5a675aaac9bc.PNG)
 
+## Añadir datos de vehículo
+![ADD_VEHICLE](https://user-images.githubusercontent.com/92544264/157751655-5c137a18-e079-4785-ad81-086afa8ffa46.png)
+
+## Actualizar datos de vehículo
+![UPDATE_DATA_VEHICLE](https://user-images.githubusercontent.com/92544264/157751680-e459a37a-c1c2-4f02-9ee5-cee495eb5cfa.png)
+
 
