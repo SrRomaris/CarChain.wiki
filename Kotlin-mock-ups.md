@@ -4,7 +4,7 @@ Hemos realizado una primera implementación con Kotlin y Android Studio de los m
 ![Screenshot_20220310_213850](https://user-images.githubusercontent.com/69820815/157758218-4cdf3794-7ea3-4279-8eef-34c12d8e5cb8.png)
 
 ## Menú de navegación
-![WhatsApp Image 2022-03-10 at 10 54 59 (2)](https://user-images.githubusercontent.com/43822715/157718689-0342a2cd-43e5-45b7-a80e-ed96ae8c77fb.jpeg=100x20)
+![WhatsApp Image 2022-03-10 at 10 54 59 (2)](https://user-images.githubusercontent.com/43822715/157718689-0342a2cd-43e5-45b7-a80e-ed96ae8c77fb.jpeg)
 
 ## Buscar vehiculos
 ![WhatsApp Image 2022-03-10 at 10 54 59 (1)](https://user-images.githubusercontent.com/43822715/157718699-09e9d996-30e2-4fd5-98af-3bb8ec5e359e.jpeg)
